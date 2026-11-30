@@ -28,9 +28,9 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "Namangan 3-sonli texnikum — Rasmiy veb-sayti",
+  title: "Namangan shahar 3-sonli texnikum — Rasmiy veb-sayti",
   description:
-    "Namangan 3-sonli texnikumi — zamonaviy kasblar, amaliy ta’lim va yangi imkoniyatlar maskani. 2025/2026 o‘quv yili qabuli va yo‘nalishlar.",
+    "Namangan shahar 3-sonli texnikumi — zamonaviy kasblar, amaliy ta’lim va yangi imkoniyatlar maskani. 2025/2026 o‘quv yili qabuli va yo‘nalishlar.",
   keywords: siteConfig.keywords,
   authors: [{ name: siteConfig.name }],
   metadataBase: new URL(
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     title: "Rasmiy veb-sayti — Kelajagingizni biz bilan quring!",
     description:
       "Zamonaviy kasblar, amaliy ta’lim va yangi imkoniyatlar maskani. 2025/2026 o‘quv yili qabuli va yo‘nalishlar.",
-    siteName: "Namangan 3-sonli texnikum",
+    siteName: "Namangan shahar 3-sonli texnikum",
     locale: "uz_UZ",
     type: "website",
     url: "https://3texnikum.vercel.app",
@@ -49,13 +49,13 @@ export const metadata: Metadata = {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "Namangan 3-sonli texnikum",
+        alt: "Namangan shahar 3-sonli texnikum",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Namangan 3-sonli texnikum — Rasmiy veb-sayti",
+    title: "Namangan shahar 3-sonli texnikum — Rasmiy veb-sayti",
     description:
       "Zamonaviy kasblar, amaliy ta’lim va yangi imkoniyatlar maskani. 2025/2026 o‘quv yili qabuli va yo‘nalishlar.",
     images: ["/og-image.jpg"],

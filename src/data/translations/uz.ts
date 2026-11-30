@@ -2,8 +2,8 @@ import { Translations } from "./types";
 
 export const uz: Translations = {
   common: {
-    siteName: "Namangan 3-sonli texnikum",
-    siteShortName: "3-TEXNIKUM",
+    siteName: "Namangan shahar 3-sonli texnikum",
+    siteShortName: "3-SONLI TEXNIKUM",
     republic: "O‘zbekiston Respublikasi",
     admissionBtn: "Qabul",
     callUs: "Biz bilan bog‘lanish",
@@ -29,7 +29,7 @@ export const uz: Translations = {
     badge: "Davlat professional ta’lim muassasasi",
     headline: "KELAJAGINGIZNI BIZ BILAN QURING!",
     subheadline:
-      "Zamonaviy kasblar, amaliy bilimlar va yangi imkoniyatlar — barchasi Namangan 3-sonli texnikumida.",
+      "Zamonaviy kasblar, amaliy bilimlar va yangi imkoniyatlar — barchasi Namangan shahar 3-sonli texnikumida.",
     ctaPrimary: "Yo‘nalishlarni ko‘rish",
     ctaSecondary: "Biz bilan bog‘lanish",
     stats: {
@@ -45,7 +45,7 @@ export const uz: Translations = {
     badge: "Texnikum haqida",
     title: "Biz haqimizda",
     leadText:
-      "Namangan 3-sonli texnikum — yoshlarning zamonaviy bilim va amaliy ko‘nikmalarini rivojlantirishga yo‘naltirilgan ta’lim muassasasi. Texnikumda talabalar turli kasbiy yo‘nalishlar bo‘yicha bilim olib, kelajakdagi faoliyatlari uchun zarur ko‘nikmalarni egallash imkoniyatiga ega.",
+      "Namangan shahar 3-sonli texnikum — yoshlarning zamonaviy bilim va amaliy ko‘nikmalarini rivojlantirishga yo‘naltirilgan ta’lim muassasasi. Texnikumda talabalar turli kasbiy yo‘nalishlar bo‘yicha bilim olib, kelajakdagi faoliyatlari uchun zarur ko‘nikmalarni egallash imkoniyatiga ega.",
     values: [
       {
         title: "Amaliyotga tayangan ta’lim",

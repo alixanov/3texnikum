@@ -193,7 +193,7 @@ export default function ContactSection() {
                   allowFullScreen
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  title="Namangan 3-sonli texnikumi xaritada"
+                  title="Namangan shahar 3-sonli texnikumi xaritada"
                   className="w-full h-full rounded-2xl transition-all duration-300 contrast-[1.05] dark:contrast-[1.12] dark:brightness-[0.88] dark:opacity-90"
                 />
               </div>

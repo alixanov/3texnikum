@@ -2,7 +2,7 @@ import { Translations } from "./types";
 
 export const en: Translations = {
   common: {
-    siteName: "Namangan Technical College No. 3",
+    siteName: "Namangan City Technical College No. 3",
     siteShortName: "COLLEGE NO. 3",
     republic: "Republic of Uzbekistan",
     admissionBtn: "Admission",
@@ -29,7 +29,7 @@ export const en: Translations = {
     badge: "State Professional Educational Institution",
     headline: "BUILD YOUR FUTURE WITH US!",
     subheadline:
-      "Modern in-demand professions, practical expertise, and great opportunities — all at Namangan Technical College No. 3.",
+      "Modern in-demand professions, practical expertise, and great opportunities — all at Namangan City Technical College No. 3.",
     ctaPrimary: "Explore Specialties",
     ctaSecondary: "Get in Touch",
     stats: {
@@ -45,7 +45,7 @@ export const en: Translations = {
     badge: "About College",
     title: "About Us",
     leadText:
-      "Namangan Technical College No. 3 is a modern educational institution dedicated to cultivating in-demand skills and practical expertise. Our students gain mastery in top career fields, preparing them for successful and rewarding careers.",
+      "Namangan City Technical College No. 3 is a modern educational institution dedicated to cultivating in-demand skills and practical expertise. Our students gain mastery in top career fields, preparing them for successful and rewarding careers.",
     values: [
       {
         title: "Hands-on Practical Training",

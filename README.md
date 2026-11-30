@@ -1,6 +1,6 @@
-# Namangan 3-sonli texnikum — Rasmiy Veb-Sayti
+# Namangan shahar 3-sonli texnikum — Rasmiy Veb-Sayti
 
-O‘zbekiston Respublikasi Namangan 3-sonli texnikumining zamonaviy, to‘liq moslashuvchan (responsive) va ko‘p funksiyali rasmiy veb-portali.
+O‘zbekiston Respublikasi Namangan shahar 3-sonli texnikumining zamonaviy, to‘liq moslashuvchan (responsive) va ko‘p funksiyali rasmiy veb-portali.
 
 ## 🚀 Texnologik Stek
 
@@ -55,4 +55,4 @@ Saytdagi barcha kontaktlar, telefonlar, telegram havolalari va matnlar markaziy 
 
 ## 📄 Litsenziya va Mualliflik
 
-© Namangan 3-sonli texnikum. Barcha huquqlar himoyalangan.
+© Namangan shahar 3-sonli texnikum. Barcha huquqlar himoyalangan.

@@ -28,12 +28,14 @@ export interface FeatureItem {
 }
 
 export const siteConfig = {
-  name: "Namangan 3-sonli texnikum",
-  shortName: "3-TEXNIKUM",
-  title: "Namangan 3-sonli texnikum — Rasmiy veb-sayti",
+  name: "Namangan shahar 3-sonli texnikum",
+  shortName: "3-SONLI TEXNIKUM",
+  title: "Namangan shahar 3-sonli texnikum — Rasmiy veb-sayti",
   description:
-    "Namangan 3-sonli texnikumi — zamonaviy kasblar, amaliy bilimlar va yangi imkoniyatlar maskani. Dasturlash, kompyuter grafikasi, avtomobilsozlik, oshpazlik va moda yo‘nalishlari bo‘yicha sifatli ta’lim.",
+    "Namangan shahar 3-sonli texnikumi — zamonaviy kasblar, amaliy bilimlar va yangi imkoniyatlar maskani. Dasturlash, kompyuter grafikasi, avtomobilsozlik, oshpazlik va moda yo‘nalishlari bo‘yicha sifatli ta’lim.",
   keywords: [
+    "Namangan shahar 3-sonli texnikum",
+    "Namangan shahar 3-son texnikumi",
     "Namangan texnikum",
     "3-sonli texnikum",
     "kasbiy ta'lim",
@@ -88,7 +90,7 @@ export const siteConfig = {
     badge: "Davlat professional ta’lim muassasasi",
     headline: "KELAJAGINGIZNI BIZ BILAN QURING!",
     subheadline:
-      "Zamonaviy kasblar, amaliy bilimlar va yangi imkoniyatlar — barchasi Namangan 3-sonli texnikumida.",
+      "Zamonaviy kasblar, amaliy bilimlar va yangi imkoniyatlar — barchasi Namangan shahar 3-sonli texnikumida.",
     ctaPrimary: "Yo‘nalishlarni ko‘rish",
     ctaSecondary: "Biz bilan bog‘lanish",
     quickStats: [
@@ -104,7 +106,7 @@ export const siteConfig = {
     sectionBadge: "Texnikum haqida",
     title: "Biz haqimizda",
     leadText:
-      "Namangan 3-sonli texnikum — yoshlarning zamonaviy bilim va amaliy ko‘nikmalarini rivojlantirishga yo‘naltirilgan ta’lim muassasasi. Texnikumda talabalar turli kasbiy yo‘nalishlar bo‘yicha bilim olib, kelajakdagi faoliyatlari uchun zarur ko‘nikmalarni egallash imkoniyatiga ega.",
+      "Namangan shahar 3-sonli texnikum — yoshlarning zamonaviy bilim va amaliy ko‘nikmalarini rivojlantirishga yo‘naltirilgan ta’lim muassasasi. Texnikumda talabalar turli kasbiy yo‘nalishlar bo‘yicha bilim olib, kelajakdagi faoliyatlari uchun zarur ko‘nikmalarni egallash imkoniyatiga ega.",
     values: [
       {
         title: "Amaliyotga tayangan ta’lim",
